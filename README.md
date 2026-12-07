@@ -37,7 +37,7 @@ Renderer（每个工程窗口）                    runtime/core（嵌入式 Pyt
 
 ## 版本控制（2026-12-07 定案）
 
-- git 权威基线 `34f66be`（分支 `main`），中枢为 GitHub 私有库 `git@github.com:shaylon-L/cutting-stock-standalone.git`。
+- git 权威基线 `34f66be`（分支 `main`），中枢为 GitHub 公开库 `git@github.com:shaylon-L/cutting-stock-standalone.git`。
 - 双机（办公室 `F:\同步` / 家中 `E:\下料二创`，经 NAS 同步）各自 clone 该仓库，日常 `commit → push → pull` 同步，玩法与插件版 `cutting-stock-dev` 一致。
 - 旧 24 个 commit（`0ecfa89…406a430`）因 2026-12-07 09:07 目录重建丢失、不可追溯，一律不再引用。
 
