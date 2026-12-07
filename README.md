@@ -35,6 +35,12 @@ Renderer（每个工程窗口）                    runtime/core（嵌入式 Pyt
 - 协议契约（stdout 协议行 + result.json schema）的真相源在 `cutting_stock_dev`；本仓 `shared/schema/` 持镜像，靠 `schema_version`（当前 `1.1`）握手检测漂移。
 - 内核升级流程：`cutting_stock_dev` 改 → 构建产物 → 本仓 bump 版本锁 → 跑契约断言 → 两壳各自真机回归。
 
+## 版本控制（2026-12-07 定案）
+
+- git 权威基线 `34f66be`（分支 `main`），中枢为 GitHub 私有库 `git@github.com:shaylon-L/cutting-stock-standalone.git`。
+- 双机（办公室 `F:\同步` / 家中 `E:\下料二创`，经 NAS 同步）各自 clone 该仓库，日常 `commit → push → pull` 同步，玩法与插件版 `cutting-stock-dev` 一致。
+- 旧 24 个 commit（`0ecfa89…406a430`）因 2026-12-07 09:07 目录重建丢失、不可追溯，一律不再引用。
+
 ## 目录结构
 
 ```
@@ -55,7 +61,7 @@ docs/       开发路线、门禁清单、设计记录
 
 ## 开发路线
 
-见 [docs/开发路线_M0-M4_门禁.md](docs/开发路线_M0-M4_门禁.md)。当前状态：**M0 环境已部署，待冒烟验证**。
+见 [docs/开发路线_M0-M4_门禁.md](docs/开发路线_M0-M4_门禁.md)。当前状态：**M0 选型验证 POC 已全过（8/8 门禁，含剪贴板保真真机验收），待开工 M1**。Univer 口径：2026-12-07 起 OSS 11 个 preset 全量装载，后期按需裁切。
 
 ## 关联文档（在 sibling 仓 cutting_stock_dev）
 
