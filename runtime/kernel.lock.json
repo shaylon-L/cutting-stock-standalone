@@ -1,0 +1,1188 @@
+{
+  "core_version": "1.1",
+  "source": "E:\\下料二创\\cutting_stock_dev\\dist\\py",
+  "resolved_at": "2026-12-06T20:49:33",
+  "file_count": 236,
+  "files": [
+    {
+      "path": "_asyncio.pyd",
+      "size": 78048,
+      "sha256": "dc6db118862ab3298e55e0f7c44c2c0dae4af9e810d2578271280202d6aa098a"
+    },
+    {
+      "path": "_bz2.pyd",
+      "size": 87776,
+      "sha256": "d28c3dd1c22bfb8a6e8a6a9c2359842b797d08e878ecb7805f60e86a45589d11"
+    },
+    {
+      "path": "_ctypes.pyd",
+      "size": 142560,
+      "sha256": "25d9b0be550d428fecc697ca20450343a7c3ce77c9f5283e9aecfd188d609250"
+    },
+    {
+      "path": "_decimal.pyd",
+      "size": 290528,
+      "sha256": "8d41a84db20a9b985e98c802ad6833cf9625c744ad35478dd346f54f81488706"
+    },
+    {
+      "path": "_elementtree.pyd",
+      "size": 138464,
+      "sha256": "16f4d30a50fc25950762a8bbef9dd6c5750729345539c224d489be33e6d6f340"
+    },
+    {
+      "path": "_hashlib.pyd",
+      "size": 69344,
+      "sha256": "36ce760b9fac53fe51755f30a68d86f5fde89bf1b66c65c19e04aa3afa404ac2"
+    },
+    {
+      "path": "_lzma.pyd",
+      "size": 160992,
+      "sha256": "5f7003f9f0256e36351ca2810b3485db28579b08e4d1d65f6f211fcd1136f395"
+    },
+    {
+      "path": "_multiprocessing.pyd",
+      "size": 38624,
+      "sha256": "9e87ce081fbcf0b6596fcba98e121379ad72a33d68e6b2af7a8bcc5b900229ba"
+    },
+    {
+      "path": "_overlapped.pyd",
+      "size": 58080,
+      "sha256": "ac877f3da413c1523c07b6a0dd1f7e0d7ceb3e8590a5e9e20a78eb1bcb700793"
+    },
+    {
+      "path": "_queue.pyd",
+      "size": 36576,
+      "sha256": "bb53357b4e91ac23ed4061f15ff3e5e91a5b3be1cbb0c6cf294521ae5b4efa1c"
+    },
+    {
+      "path": "_remote_debugging.pyd",
+      "size": 84704,
+      "sha256": "38f30e6188450374a993e8fc07e7d41a90842c19290f5c6b46ca10b93c831587"
+    },
+    {
+      "path": "_socket.pyd",
+      "size": 87776,
+      "sha256": "25ac83cac32ed0d67b2cc9672ce64cb53f0a29a75b14c276e901023ff43da5f9"
+    },
+    {
+      "path": "_sqlite3.pyd",
+      "size": 132832,
+      "sha256": "b0c4edff6d60f300373ec929ab915f95ee601bf167e04d28e4e9e28a8e536fe0"
+    },
+    {
+      "path": "_ssl.pyd",
+      "size": 190688,
+      "sha256": "5c07572df2913618cfb851b608cb5f74d740fcce5c3f2e63dc0a2ba39ab35dad"
+    },
+    {
+      "path": "_uuid.pyd",
+      "size": 28384,
+      "sha256": "a09308efd309732e3745e70b4456235579c450cac32bed616dfb3913b56f6637"
+    },
+    {
+      "path": "_wmi.pyd",
+      "size": 40160,
+      "sha256": "0ab1fbcf18c95d70343012feb1aad61e1ba95aaed5b4a08e57fc5990e8a9a452"
+    },
+    {
+      "path": "_zoneinfo.pyd",
+      "size": 51936,
+      "sha256": "c471587b0741aa0b795dcda76667a69e40aeb881b54ea3601a26e050cb27dc8a"
+    },
+    {
+      "path": "_zstd.pyd",
+      "size": 503520,
+      "sha256": "262aea62a994920daf152a10bdc0ca83a8b1c0874e71db23734862431de182c6"
+    },
+    {
+      "path": "core/cutter_layout.py",
+      "size": 32179,
+      "sha256": "52cf8393764684c8ea3c37d59dbdd67199f7635ac4dbc0451264da2ca79104e9"
+    },
+    {
+      "path": "core/cutting_stock.py",
+      "size": 28929,
+      "sha256": "c06c27e27c5569414c61c0ef456078669d866a094b5b76b554fb7bc0b8970e65"
+    },
+    {
+      "path": "core/entry_exe.py",
+      "size": 10514,
+      "sha256": "9dd86e47fc4138e5c998592f3a52954277e292987a2460cfc4107d9d23e2fc94"
+    },
+    {
+      "path": "core/multi_profile.py",
+      "size": 53650,
+      "sha256": "f9fc0a706af401f22405d80027bf92156221d1f64d81f924c395d53a2fa876cf"
+    },
+    {
+      "path": "core/solve_progress.py",
+      "size": 15154,
+      "sha256": "2cf6d40e9def73b814bc793bda3e95ee574632acb1668ab30bf6b6d679a67007"
+    },
+    {
+      "path": "core/spec_library.py",
+      "size": 12818,
+      "sha256": "281562072e57bff3db6f9f67cda0883ecbc49df875d19a3b6213f853f5bbf3b8"
+    },
+    {
+      "path": "Lib/site-packages/et_xmlfile/__init__.py",
+      "size": 228,
+      "sha256": "010e3fd9c354132507947a3e63719debef12ffa7b229de798d83b87a1db7507c"
+    },
+    {
+      "path": "Lib/site-packages/et_xmlfile/incremental_tree.py",
+      "size": 34534,
+      "sha256": "957e154ad7f350d2b48edad5b2fb213c436eec4ff3422ae0964c91b73183c048"
+    },
+    {
+      "path": "Lib/site-packages/et_xmlfile/xmlfile.py",
+      "size": 4886,
+      "sha256": "e9077106ad8fd027f7e51fa8c978cb979c0e22d7c9278632e8094817d457ec18"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/__init__.py",
+      "size": 603,
+      "sha256": "b36b17729f138575c7b3035287e52e422e411eca1ab2e7335328cd373d15ba97"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/_constants.py",
+      "size": 306,
+      "sha256": "ae139e43ac0d1fa8f0ef71b8236e3656d6e6c8cf1fbdd355c0eb0e8c9949e935"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/__init__.py",
+      "size": 122,
+      "sha256": "39737314547d765c545e2b965f229255044989085915e97efd1412de61cd9eb4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/_writer.py",
+      "size": 4015,
+      "sha256": "dc8e962ca1091ae15ef2b3a3c5d015b834f8b19623718a39efeeaf7a519ea5d4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/cell.py",
+      "size": 8922,
+      "sha256": "85526c302f64240c716ff0aca49941af00eddaacdf71c3ba6037cf1cadc10424"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/read_only.py",
+      "size": 3097,
+      "sha256": "0295e4a1f9942b94084acb93819be664ab14f0fb9f490b6a7b6c666164e02e77"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/rich_text.py",
+      "size": 5628,
+      "sha256": "b80666181edb6035276a71c8d2f26629b7d217cae2b88612e42c25554ff7fdf3"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/cell/text.py",
+      "size": 4367,
+      "sha256": "69c53a05940d4a6571e1b0573e015abe8c667e83db558ae6ff3b69d5b19e3a67"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/_3d.py",
+      "size": 3104,
+      "sha256": "49d9b44cda571d736838b53088e49c72fef2170ade97ffab8d0864ac3a80005e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/__init__.py",
+      "size": 564,
+      "sha256": "6a0e1808dd41dc91f49644bbb628990a8855000e75c7fa5e8c674032ec5a2356"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/_chart.py",
+      "size": 5746,
+      "sha256": "8f9c67ea6418999e04ef2d95d57bf1d63c215f6fceebc329fbccde5d1b5e4bb1"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/area_chart.py",
+      "size": 2890,
+      "sha256": "b91383ddf76eb3ac83d531aef3b8f8cfb2ad3841fbb48fb76793452bbdf0c20c"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/axis.py",
+      "size": 12580,
+      "sha256": "ca89a6cb9ab699058a9a62d1a2e581a629a20590c13352be50a008c02c0a0cd7"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/bar_chart.py",
+      "size": 4142,
+      "sha256": "fd340795e313de049ae81d4190a0ff1642c572ff0b45aa221dba72db27e52cee"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/bubble_chart.py",
+      "size": 2004,
+      "sha256": "28bed56581722c3a40f0c0be205b5101420ddbadb12ba3338d4e350eb4958296"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/chartspace.py",
+      "size": 6069,
+      "sha256": "3ee3c606c55ba4ae496a06c1ed25a0a78270750b53ad9cc89bc99fde47c602e6"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/data_source.py",
+      "size": 5782,
+      "sha256": "180b96a02389e24ed164d259919724d33b7ff83e547c3130ab0437343e3eb37e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/descriptors.py",
+      "size": 736,
+      "sha256": "ba3faaa6dc0a3817a0ed4e7104de10250d8ec10bc543ba389f978c5d72164bb3"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/error_bar.py",
+      "size": 1832,
+      "sha256": "192fcbecf8b228d9c9547bd0a86da12f1116db7ee280b2c26ad08d0bec463319"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/label.py",
+      "size": 4133,
+      "sha256": "223bc8f826634d8f3276853350e8a171bc68456892a456ff8a90fa0b623c3eee"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/layout.py",
+      "size": 2040,
+      "sha256": "4076a4a7f08872836ebe3c9932c436a7fa8fe380c842ce1aaaecbbca59fde093"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/legend.py",
+      "size": 2040,
+      "sha256": "88f33270e8580c0558774e4e53f40307e1926af770ff52fd08cb892044cea062"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/line_chart.py",
+      "size": 3951,
+      "sha256": "ead0320c2cc58ae88116e5034d68507a91fcc550b1dace7b947f79d5c11cc27d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/marker.py",
+      "size": 2600,
+      "sha256": "91fc9b324b212b7a9e7ce516ece5fe3acd2f7e5e4e0977e0f0ccadc070b68bec"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/picture.py",
+      "size": 1156,
+      "sha256": "43878135030a4031d1f754673dceed33e61955d7275a771e75495f6a08faee09"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/pie_chart.py",
+      "size": 4793,
+      "sha256": "50ebe48eb06935dfeb4feaef29ca4f79577d74af842dd3086878c0504afaa0df"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/pivot.py",
+      "size": 1741,
+      "sha256": "f645439a7c67474b90450f966e5eaac3c79ec3d2c686aa2668305a5ea406658e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/plotarea.py",
+      "size": 5805,
+      "sha256": "7a6ef2a2b5c5cfd4a626bbaa391e0f9feda8123d12bb8ae7cf235ce5ed0867f5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/print_settings.py",
+      "size": 1454,
+      "sha256": "53007a2a7eb190b4417a35d2725faeb45f1d90d855ecb9b72df93b002a5b460b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/radar_chart.py",
+      "size": 1521,
+      "sha256": "f772356357665d9e98d05d55297cfd237c75b9f830ca004e75b3d9ba64799f7b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/reader.py",
+      "size": 802,
+      "sha256": "a100fedbda3148b5b6cb35ddc97361cd060d5e033ae18de455238892b3d90ae5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/reference.py",
+      "size": 3098,
+      "sha256": "3774f8a98307f4156bb5b0d188a219cfea86bcf01d7eab964c62f45cac43f46f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/scatter_chart.py",
+      "size": 1563,
+      "sha256": "24c537da38f14e3eedc4f2764de6c11cf4b951c32c44756a2f3fe9b27376619b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/series.py",
+      "size": 5896,
+      "sha256": "93c791f1cbe21fd10f9654638ebff66be947e52dff1d60532f213b5ca821cd67"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/series_factory.py",
+      "size": 1368,
+      "sha256": "7b2d7380dc0cd60e1b43007d94b84ce84f9cb4b20cda42d63375fb08fc3c483b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/shapes.py",
+      "size": 2815,
+      "sha256": "26480ccb70d458328b57a2591ca6ffa5406f5a9cd3010ddb89432bfb57c95995"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/stock_chart.py",
+      "size": 1604,
+      "sha256": "609ede125057e68987ce22a8e35ca04c0ec5fcd124c8894551f74325766e2a13"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/surface_chart.py",
+      "size": 2914,
+      "sha256": "ffec86117f8ebb634956624203f2bf6d22f2ce4f91bdb3eea7240b9a37c25a3d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/text.py",
+      "size": 1847,
+      "sha256": "be82427f83cae689665f483fe6ef5a428f01e4ba4252539eab88f8a673b2fc0d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/title.py",
+      "size": 1952,
+      "sha256": "2feecac7072931bd9a664e2292032c22014f56d05a7c8a69c7dca477914f278c"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/trendline.py",
+      "size": 3045,
+      "sha256": "f6959225af40770b5deaffe2edd3d3eea34ace13ab48c599e10b803a7b595958"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chart/updown_bars.py",
+      "size": 897,
+      "sha256": "400e25c8432d315bd90ab614a476583154b5c6c9da378fd3e54062e84ee2950d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/__init__.py",
+      "size": 71,
+      "sha256": "dce9f2d5635bc715ae75d4d6fa97ae50fbcedf1a8858559edc36b6394cec5672"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/chartsheet.py",
+      "size": 3911,
+      "sha256": "1935cd7d03d805a4b807b5c1e1fee00e4028da40a3b59aa2765ea20f1a7e250f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/custom.py",
+      "size": 1691,
+      "sha256": "a9581e0b34fbb75b4dfe90f068baad477b9bb8f0cb79347928a95cc709d359af"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/properties.py",
+      "size": 679,
+      "sha256": "751d67ae9db616c3e4c83af041a655eedfa9f99d8973cf18d8884819b06f1619"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/protection.py",
+      "size": 1265,
+      "sha256": "7898b110199da130cedbfd21ea0e75b1d49d7d274268ff1450db1b12a1ddb3a5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/publish.py",
+      "size": 1587,
+      "sha256": "3ebc2ab142a7d922baed9337344193f451f89ce282d5c3b1c66df7db68476b04"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/relation.py",
+      "size": 2731,
+      "sha256": "64001f1196fadfdbded24e81c91c261dd8c1ae3a950b46c738b808701c11c7aa"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/chartsheet/views.py",
+      "size": 1341,
+      "sha256": "332dc0bbe0c401c0b8970040461ac2730b0decba7d1fa705413f92880709964a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/comments/__init__.py",
+      "size": 67,
+      "sha256": "93f409f8e3d199ef07800610972c5b6d18664b59f6172a30a8879e9015beeefc"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/comments/author.py",
+      "size": 388,
+      "sha256": "3d907f7e342a8849bc05d1c36e56dfcc1d20ce416f1025aae62d6348778965ca"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/comments/comment_sheet.py",
+      "size": 5753,
+      "sha256": "52fd913e9231ae29033c706be588f574392eb1907def2544f8d413334f849c19"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/comments/comments.py",
+      "size": 1466,
+      "sha256": "0b1bab01633b59b09d6dec9af8342495b8964856b186dad4341644cee953cb17"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/comments/shape_writer.py",
+      "size": 3809,
+      "sha256": "2ecd5dd12b1c7f118cf47daca63c4c34778949a649b8b6b0957b38b78a87eefe"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/__init__.py",
+      "size": 1592,
+      "sha256": "7e5b45fff09d18af7b97657732d203c5bc2057fa75019bcb772a9c12d5cab2ab"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/abc.py",
+      "size": 155,
+      "sha256": "63e2faa68cf3823afcd4e7d7b230e418378a12ae8139f32bea7beb169b3fa3a4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/numbers.py",
+      "size": 1617,
+      "sha256": "d9d7241343c74fb781f3d49cd8176558e1f864b5d6b77fdea3bdfe0b346e8d46"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/product.py",
+      "size": 264,
+      "sha256": "f9b0e034c1c60e06da860c348ea6a57bc4de20044bc3b1ced2ca1000bf5bff89"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/singleton.py",
+      "size": 1023,
+      "sha256": "4751e21fb5e98da5b892bdc620b58c738851199917c9cd322bb4f58dc83f4168"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/compat/strings.py",
+      "size": 604,
+      "sha256": "0ff4d67fc427307e96331eb1b820df5e5d1ba1cd64f6aee3f2119a9554364549"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/__init__.py",
+      "size": 1952,
+      "sha256": "78849347449ad5928a3503f1319b6a944dfd26e818ce48f18997fbbbd7edb62c"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/base.py",
+      "size": 7135,
+      "sha256": "f82b8d7ecc0419ace03a85f71ae33606cdb39012264fdf764ef476475c6c9d73"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/container.py",
+      "size": 889,
+      "sha256": "21c3bdd4cd36851d2f5d9b561aeaf3d081f5562d8fa041023f53c46f3eb61494"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/excel.py",
+      "size": 2412,
+      "sha256": "77a6ba9ada19fb7de3c0c1a582f3532f9e1ca8b00d2b284c8a11baf3cee3f2bd"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/namespace.py",
+      "size": 313,
+      "sha256": "2e32387bd474f4d49b0a5aff7b0bf46261e0598f113b9c6ad6cf92a40bf3db0a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/nested.py",
+      "size": 2603,
+      "sha256": "e4b4ac7f6baf4cab2b1841101752955cc2c7645a118262df2ff9735b49564232"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/sequence.py",
+      "size": 3490,
+      "sha256": "3aa177e0afe7502e3a5c3e41ffac73187784202cfff368641643455e90644921"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/serialisable.py",
+      "size": 7361,
+      "sha256": "53fef03041904483a28a65142f801b74e89631cfda2f229e6919e3fd9edd54ef"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/descriptors/slots.py",
+      "size": 824,
+      "sha256": "c4d8f9bcb596a28ba7a58a9b3f62439e78654e24cb467fae4df4319dca457e7d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/__init__.py",
+      "size": 66,
+      "sha256": "c655d5693dc5b3d96dbdb6d12064d2468c3d930f6784b637663d4c9babd74471"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/colors.py",
+      "size": 15251,
+      "sha256": "77dd9de8b42fdb18b8c55b7417a6c4273fa4a5ee1a86084db0e218d3f7318102"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/connector.py",
+      "size": 3863,
+      "sha256": "e1b7ba905c039a2c6a617ea4a36d8913772a27dc5433b951a2749eaf50435606"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/drawing.py",
+      "size": 2339,
+      "sha256": "59bbf6e1365b35a3e780347769d3a3ea350183e8b2318c9fbe010f83ee483eef"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/effect.py",
+      "size": 9435,
+      "sha256": "bd9e6bf64dc97f2680a0182017337dc32bec1039cc9c09a4419b1d550375fb0a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/fill.py",
+      "size": 13092,
+      "sha256": "67f9006396e7720bb55a464dbe08e25f9b9cad823a18b5f2522e87dff9a77b69"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/geometry.py",
+      "size": 17523,
+      "sha256": "d1433984c1d8cbf4770be947b79c773440839fb3b5b5f6cabb907078bc1d2e58"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/graphic.py",
+      "size": 4811,
+      "sha256": "d35dca8664eaa753c52a1b7d951440e921e3ce7c6af442f8bbfc9b03cf0eb829"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/image.py",
+      "size": 1455,
+      "sha256": "44e3b46098f31fd7aa8cf50a5396ccb6de1b5e71c52bdba87c36b6fff4771b69"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/line.py",
+      "size": 3904,
+      "sha256": "091c55d0d52971ee117d73c3965a1d7277a81e4f2faf622777c1da5a752fd871"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/picture.py",
+      "size": 4205,
+      "sha256": "b436286f6c787a7710f6b51639edbd3eab624520c48fbe3a8fe4af43bad5575d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/properties.py",
+      "size": 4948,
+      "sha256": "4f22ce1777a1a77f1726fbaea4d65db0ea99d073579153c10d8c14e4ed468413"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/relation.py",
+      "size": 344,
+      "sha256": "2276ccef9ca65948c8097863c82718aa9d4559c7c2169f6af6f79c60ba6dce4e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/spreadsheet_drawing.py",
+      "size": 10721,
+      "sha256": "094592a48616387504a7e5123801953652df5c140e6dc19d83f459fdb8203d83"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/text.py",
+      "size": 22421,
+      "sha256": "ebf4a122ef452c6ecc26f30bb3f1bfb536ad4da06ac69697e4a30ac527d363b6"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/drawing/xdr.py",
+      "size": 626,
+      "sha256": "5c4db2473942aa82415a0dd33d1c5e9736781a6055f5d0c54ed889809664bbe5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formatting/__init__.py",
+      "size": 59,
+      "sha256": "be990bdc48a631afa6a098dc5a4e25ddb216749ddcedaf2928e7c69673ed7bd7"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formatting/formatting.py",
+      "size": 2701,
+      "sha256": "01d5e5ae189ce023efc89df4d281493c9507fb6bd2d1534e2e236e76ddd4dba7"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formatting/rule.py",
+      "size": 9288,
+      "sha256": "f7a15ce7e8520720abbe40b53b46a01286722fd1bf01d7ae96b8d15e77ffad9f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formula/__init__.py",
+      "size": 69,
+      "sha256": "020bc476e9d5af2873c1e72e1553b611ecdd253de1e60097a70da3ddfe555160"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formula/tokenizer.py",
+      "size": 15088,
+      "sha256": "a358c300e97bf588825abfb62e64880b201b866da175bfb7ee3ae26ac9afe1d7"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/formula/translate.py",
+      "size": 6653,
+      "sha256": "66cf5a76a7d94c0ba8f09fd035ba8adef8d00e5485856734bd673a4c230362b2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/__init__.py",
+      "size": 90,
+      "sha256": "29c36d3b6ce8622cce806fa26736b265f7d22f559e651f7c8b543c4184d185f2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/core.py",
+      "size": 4061,
+      "sha256": "3926d214666b298719b337077b72e1404ca201fd96ca5c319b8ffa37c58ef98a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/custom.py",
+      "size": 6738,
+      "sha256": "b82125ec8c084c55f6a4ec620084e7bcd6dfb1abfcd2e1c1d305d416f8c84544"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/extended.py",
+      "size": 4810,
+      "sha256": "24592cc4377aeeb039ee7fafc60e3cb5b7998768362c439bd1f8092dea9b4d63"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/interface.py",
+      "size": 920,
+      "sha256": "be5195b7862fc94478517f53afdc66927d46f2cff29d856d031e28909ebe83ff"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/manifest.py",
+      "size": 5366,
+      "sha256": "cb9ce80d09e1275696fc73cb22d63f584f787d22d2e23c6f7c8aa7fc9db327a4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/relationship.py",
+      "size": 3974,
+      "sha256": "8cb86f16f0d56414536535e8911aebb0488b23d0a6165ba5846cc0fce60a3344"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/packaging/workbook.py",
+      "size": 6495,
+      "sha256": "b388e5e20aaa3246941e6300479d9d73d66835389eb9772ad4e1b7720343623c"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/pivot/__init__.py",
+      "size": 35,
+      "sha256": "735dbef6430f5a551d8f04a864fb05a66796f0a5571f41c21a93b776509356a2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/pivot/cache.py",
+      "size": 27840,
+      "sha256": "90a40c11ca186fdb1c97f08d3567e634e4dec03e52de1a411b056232d0c2cb1d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/pivot/fields.py",
+      "size": 7057,
+      "sha256": "d0240b75338185801af607c465bfdbbe4802c7c7de012629eb876a16c90392a5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/pivot/record.py",
+      "size": 2671,
+      "sha256": "738e5fb7562c3c05519de31587f5af510d6766df51250fe3a2c46ea252b1dea1"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/pivot/table.py",
+      "size": 40756,
+      "sha256": "ae228179bd5a2025d68a99e1a52692c7d8aa3fe0247dcc8e4a6dc37e5e34edd0"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/reader/__init__.py",
+      "size": 35,
+      "sha256": "735dbef6430f5a551d8f04a864fb05a66796f0a5571f41c21a93b776509356a2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/reader/drawings.py",
+      "size": 2209,
+      "sha256": "8993e893c0dcfe664cc913e4fc47c35c342f65dc1f1f06d88efc5f2b6717b5a8"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/reader/excel.py",
+      "size": 12357,
+      "sha256": "9204ad42d3b58f4bd5e7a196697c68dc6036117ba8b86b6716b45532872af046"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/reader/strings.py",
+      "size": 1113,
+      "sha256": "a06d8caba7810f4f849453b13dd1d30549ac854c5336b2b5b27b3550945a562b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/reader/workbook.py",
+      "size": 4352,
+      "sha256": "e30d0b455eea34d1870e761dd7dcd48169c93845fcb478e6def964c70965cefe"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/__init__.py",
+      "size": 363,
+      "sha256": "d9034d765cf80a386790141536167ed76633ef7fee1c88a7a91296a3f4e33708"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/alignment.py",
+      "size": 2198,
+      "sha256": "c10384b666213c916d9ee06ad23b8c7b912c0a9f43352552d62781865027c161"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/borders.py",
+      "size": 3302,
+      "sha256": "04b5133b205bc56433bfc2ae875bb8b167c98883c973c404c5bee71b07529977"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/builtins.py",
+      "size": 31182,
+      "sha256": "70cb49bdead54a37487427243fa2fe02523438b3113e06d0c1a25652495d0345"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/cell_style.py",
+      "size": 5414,
+      "sha256": "f0e97917a92d29e4aa843545fb5d30e5e221ed6fa39338a3a4f3c7aaabf5a83b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/colors.py",
+      "size": 4612,
+      "sha256": "4acdd0a8d4b9608495909c6535f778abf612ac529d2a301358b0d2bb6acf3017"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/differential.py",
+      "size": 2267,
+      "sha256": "76a1069f2fe8bb58c2ded7a005a975c3f51b38dc901095ef18f511b3cc56c1f5"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/fills.py",
+      "size": 6380,
+      "sha256": "2e64781f4d06cca0d6c988f30c46b2cca64ddbc4bf9ae0fae43bc015695b6822"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/fonts.py",
+      "size": 3516,
+      "sha256": "9e47a225480a62759a113be7e75b0ea3dcd05c988e1092870d3aafc6dd098817"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/named_styles.py",
+      "size": 7254,
+      "sha256": "9df2f528fa5de9bd18d2a06b189435e4450e79b7de3b579905084f5697195bea"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/numbers.py",
+      "size": 5097,
+      "sha256": "ea42bb99d043fb4c6cedb8d80c5346b1402fa05bd1bb9c12323385f49e63f86a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/protection.py",
+      "size": 394,
+      "sha256": "0541e0011abb4a33957d6fd24f9de12825287d50445979f72e79ff7399f88bf2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/proxy.py",
+      "size": 1432,
+      "sha256": "6a3b2fcd1a7f30e795feb65211f568b62ebeded5bc6a8c28e7f1e3c29d8095f0"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/styleable.py",
+      "size": 4499,
+      "sha256": "625ffea0f96312e17383db57292482baf5912f82f41c2e5b1cc1495617b1e8e7"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/stylesheet.py",
+      "size": 8790,
+      "sha256": "ee4669cf26af2eb38971d66a6739775994f233ad02a963fc8bf390d09ff5c72d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/styles/table.py",
+      "size": 2801,
+      "sha256": "55ec51a8f3d09a347359ed6b5533a0c8e420be5081b8461389fe4c115ff4aac9"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/__init__.py",
+      "size": 324,
+      "sha256": "c0230d5e0228038685e2da52b92cf19b59374a624918e123b5d6ea7496591bb2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/bound_dictionary.py",
+      "size": 717,
+      "sha256": "cdfcdf950a26d45a9f130f2e7b106a23c784c427805842f34a4e13aaaa43fb0f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/cell.py",
+      "size": 6967,
+      "sha256": "3fba20e1ce0971237ffda988b2e6c832048c950e12ac0039799d1c8e4a1795a4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/dataframe.py",
+      "size": 2957,
+      "sha256": "77748f79be29f58285c2515351685d554618c8c2cdaddf5ab42ea249fd9007ac"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/datetime.py",
+      "size": 4529,
+      "sha256": "c50f331c915bfa7e2794de9f03f7c564a1e51de34e07b125e3ca7df9838fbc61"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/escape.py",
+      "size": 790,
+      "sha256": "e1d81c4a549d3cd934be424d1d150af69a047bca67e2c048439463cfeec7d549"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/exceptions.py",
+      "size": 889,
+      "sha256": "593e34813c9df5852183531ea993731e9f6a2672f9797cdb0846ff56d1e9dca9"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/formulas.py",
+      "size": 4248,
+      "sha256": "f88d33caf89c05931a007d57cec9a6104cc4e0607e340eb4e5a02b595b7d8a4e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/indexed_list.py",
+      "size": 1257,
+      "sha256": "841b103fd82e9d38adee229d306c3fb4cdf2e6e2295c38d4c7b8ecc1b405e837"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/inference.py",
+      "size": 1583,
+      "sha256": "74cd45056fd1c7fc44ecff2f1a8e963616c17bed9eaa91ae263e1ea9d4bb5231"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/protection.py",
+      "size": 830,
+      "sha256": "a299bb19533678f42fa4dcca4fe5b9eaefb4c8ff25892f56264c69ce91bfb44d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/utils/units.py",
+      "size": 2642,
+      "sha256": "786a46addcf2a0a96a2ecf7d7802cd0b97358122d7468e06754340a9d078c338"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/__init__.py",
+      "size": 68,
+      "sha256": "c8a32290df15aa855925ca194955b7a7d4a6b7cf226dea8dabd347846049a843"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/_writer.py",
+      "size": 6506,
+      "sha256": "a41e2cd397ab344049153ff0e4b4fed83971a979192cebad5d65607b044b55db"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/child.py",
+      "size": 4052,
+      "sha256": "affe55f433641926198738bad8fd74667b0ee624f9d7c628a5c4dd992bed0147"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/defined_name.py",
+      "size": 5394,
+      "sha256": "1001755af198538586eddbac0e2dbdc8102bd79061918b6417f1ab1729b50c36"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/external_link/__init__.py",
+      "size": 71,
+      "sha256": "60e90b236dba9f2a2907a9a84a1cc621f05172475080f8855e3559c175be0e91"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/external_link/external.py",
+      "size": 4509,
+      "sha256": "2d75ee7a3d3e7748919f0949fb5dd2f3591bb83c6f8405a8dea7e7c69b0296f3"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/external_reference.py",
+      "size": 348,
+      "sha256": "f5b297f7f420349c6fedf1147741bea1c5f265a8cc02c0f31b5d5dd268a0bb16"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/function_group.py",
+      "size": 803,
+      "sha256": "c7941f52915db23b5b15b009cd9a1fed2ad9dfbea7b9f358f769a909c6923e24"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/properties.py",
+      "size": 5261,
+      "sha256": "bcc52b8aeebb890535d71228b37edacafef7823ab591d1e0236ee7709dd5936e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/protection.py",
+      "size": 6008,
+      "sha256": "2e18b2ba839c85daee9fdc4cc2afe9c46cdb932b3389385f2a2be4d1d1c738bc"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/smart_tags.py",
+      "size": 1181,
+      "sha256": "c471d70ab50f9c7791a0cfde6a4ac23b3f9e0a972ddd8ef12874a1afdc06bfbb"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/views.py",
+      "size": 5214,
+      "sha256": "bb042a642ad16af0280432d9201b60cfbae2384844687a65c9b578717fd33206"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/web.py",
+      "size": 2642,
+      "sha256": "f3b07998467abdf1d3c32c1c1ad7182fabbb0f74722550c22715749c765e4bec"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/workbook/workbook.py",
+      "size": 13232,
+      "sha256": "a1a12bbd21f5a94a615003ce6530878f6507c8a783aac8f60f270a083720a3b3"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/__init__.py",
+      "size": 35,
+      "sha256": "735dbef6430f5a551d8f04a864fb05a66796f0a5571f41c21a93b776509356a2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/_read_only.py",
+      "size": 5709,
+      "sha256": "e8a77843eef752824363aeac911272fe4b3ec021cdb6d94686c0f1bc1f7d3ee6"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/_reader.py",
+      "size": 16375,
+      "sha256": "be9fc3ef0e038800cc77236b62942096b095bd52d3f7f0ec4998a439dfbe9f67"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/_write_only.py",
+      "size": 4232,
+      "sha256": "caa5be0ed0430d84f018204745523092179207b4922cedf1970f91b17b4fa2b1"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/_writer.py",
+      "size": 10283,
+      "sha256": "6c3b70e81579b5dced0114049103e9ac4c51afc859545923d03ca896ac55bb69"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/cell_range.py",
+      "size": 15013,
+      "sha256": "60ff00527a9414fe70395fdabcc0c5452674422da9efc45616ec32c82b9aee6f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/cell_watch.py",
+      "size": 608,
+      "sha256": "2ddc467139976d9e2cc66ea29dab058193e57758a374be7f383494befcf5dc35"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/controls.py",
+      "size": 2735,
+      "sha256": "14f2e0e0df784fe20bdbb34b83c2defd4e166034ffe806b6e4b0c6fe48840d50"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/copier.py",
+      "size": 2319,
+      "sha256": "d038b5a9292cd20ec9b609a973f336d0ef8a3c25bcd58af69b20b98f8e7c9f25"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/custom.py",
+      "size": 639,
+      "sha256": "091950f7c1b0aaa2a610392ff203d409ad00a4d336573f812ecffe44cbb78cb0"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/datavalidation.py",
+      "size": 6131,
+      "sha256": "9be3bb34ea130ebfdb01fc41f7111e63942db458ae3edcecf88140945d23e051"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/dimensions.py",
+      "size": 9102,
+      "sha256": "1f333bec5ad88b18900c2ba0453f82f59a4aabb18d15a19c8714fbdd4e1c8ac6"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/drawing.py",
+      "size": 275,
+      "sha256": "da77eb2f24d7d24022ccf208345d762b00d6f664676aaf21b3e36b481716a661"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/errors.py",
+      "size": 2435,
+      "sha256": "2a4142e1b9dc92f0a9ef85ec55703b2540a2e0c22298416edee01d75c4298e8d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/filters.py",
+      "size": 13854,
+      "sha256": "f1e523d8bb8ff106f3d51d6090ad5ce96fd4292f3efffe9794531592e9c8b9ad"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/formula.py",
+      "size": 1045,
+      "sha256": "e72bae97ab3597e2bfefc2971c2e87ac5fe92e1c72a6895d8798cc83bce69726"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/header_footer.py",
+      "size": 7886,
+      "sha256": "f7517a3540d4130ae181e5abc46f57b433f23c3d375c0b4653f38d0699007d47"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/hyperlink.py",
+      "size": 1103,
+      "sha256": "b17ccf9248e5f4158dcc2c70c0411a492e77277ee32173e69e7103fa3f0c201a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/merge.py",
+      "size": 4125,
+      "sha256": "80d3881fa109f3055c26989b02fe0231ced4a43eff0eb1af81a092bc6da29b90"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/ole.py",
+      "size": 3530,
+      "sha256": "92156fa8cb7818f73d62beb084b0df914a39d5ebb22d77c97b5a78cc579ee27a"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/page.py",
+      "size": 4901,
+      "sha256": "e2379245c0c4d12d913f3200980dc187eb97472ab48676cee61e6925d1876db4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/pagebreak.py",
+      "size": 1811,
+      "sha256": "5d714830e63855d3d009df3a9c63e0840ea139f2c62b91bf285baf8c134f46cc"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/picture.py",
+      "size": 185,
+      "sha256": "ef64dcb42c73936254f2e15f8e211b4c1b9f11ee5e4312227923c146153a9b54"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/print_settings.py",
+      "size": 5215,
+      "sha256": "93f8387e4aecf5b7f3f92f9120a2011aacd582e6ee7cc76bc964377a35d0a112"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/properties.py",
+      "size": 3087,
+      "sha256": "f625d33950bc07d0beda9a7f894e65d2be458dfdd4cefd1220e50a46b676870e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/protection.py",
+      "size": 3758,
+      "sha256": "be3e4ce96582e712a21de592fed26a5f1ae53891c9ec6a56d8974fc3bafd8e31"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/related.py",
+      "size": 335,
+      "sha256": "64b0e981cad6e835a5f2fbe1dac49507faf52721bc6c2f0489c0812a37ecb13b"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/scenario.py",
+      "size": 2401,
+      "sha256": "565256e298b5393cb5709f66ed9c5acc8cbc3d2968d7b046a675188b198da2d4"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/smart_tag.py",
+      "size": 1608,
+      "sha256": "9cb6edd3822a78996593b4e6352d5e4cd75bece9f98cc7f79657f2cb7a2d0d29"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/table.py",
+      "size": 11671,
+      "sha256": "823b7e8cd3fc761572f30e60fa0309a5f1cef9e575128c49cbdd728bee471bae"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/views.py",
+      "size": 4974,
+      "sha256": "0e465ca6dc296e99251c82d296f2be6b62e627b0566f5c1b0dccf625597be34e"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/worksheet/worksheet.py",
+      "size": 27572,
+      "sha256": "e09339aa3a09ba6b5ca9fb471648a6b45110af3ec4d830665e7915a3b477597f"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/writer/__init__.py",
+      "size": 35,
+      "sha256": "735dbef6430f5a551d8f04a864fb05a66796f0a5571f41c21a93b776509356a2"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/writer/excel.py",
+      "size": 9572,
+      "sha256": "ea2a179f78521c72149e45b6c02c8180f0380a770ee855cbe72192033b2aa7a6"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/writer/theme.py",
+      "size": 10320,
+      "sha256": "e4786afb4b8fe79b1ffd9870ee2dccf5acc27c28c02d0c68a3b095ffd40f9930"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/xml/__init__.py",
+      "size": 1016,
+      "sha256": "0392a3d065a4e5723ecc9c5b00be6f229a55fc08041cb46f786bbc44ae5ced4d"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/xml/constants.py",
+      "size": 4833,
+      "sha256": "1c336785c8fe58ef5ac8ee0cab071adc0bb465335fb03a960ed95e444b3f5ada"
+    },
+    {
+      "path": "Lib/site-packages/openpyxl/xml/functions.py",
+      "size": 2025,
+      "sha256": "8c1b5f6bcfffc388019443c61cb18202d26268d28fca28532ec7e68a0caadbf4"
+    },
+    {
+      "path": "libcrypto-3.dll",
+      "size": 6242552,
+      "sha256": "53c529145339fb042a3dcd3a09c2d7753204f8b4fc79d99e0d31e69a33985958"
+    },
+    {
+      "path": "libffi-8.dll",
+      "size": 39696,
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+    },
+    {
+      "path": "libssl-3.dll",
+      "size": 1329912,
+      "sha256": "b17a87979862d19241edc4318f967e24c3ec356ed6c2368f561179fab2311001"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 35407,
+      "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68"
+    },
+    {
+      "path": "manifest.json",
+      "size": 60865,
+      "sha256": "601632996a554673f272dda6cac721ee015372c4f0578018d6f1191bd2c7c64f"
+    },
+    {
+      "path": "pyexpat.pyd",
+      "size": 222944,
+      "sha256": "133942bde91fe43289076a0b50a01b265df4ead078617cca6f6604a4166e1260"
+    },
+    {
+      "path": "python.cat",
+      "size": 595524,
+      "sha256": "10da2cf78c77c5bf69469bcb652df2eb0af63d7f9ba08ba3cd4512aed6a42525"
+    },
+    {
+      "path": "python.exe",
+      "size": 106208,
+      "sha256": "03168c01b7b7491423350e82c26fee71f35b43694d1319d3c668bda6903a0c38"
+    },
+    {
+      "path": "python3.dll",
+      "size": 73952,
+      "sha256": "22c6e46d8bd563cdb072650901461ef68be2ea6cb1e80af859559d9395a27e39"
+    },
+    {
+      "path": "python314._pth",
+      "size": 56,
+      "sha256": "c0d481fce321adc1df64ade5d99f7924f15129c14ac02ccc1289ebdf75b1b7c4"
+    },
+    {
+      "path": "python314.dll",
+      "size": 6778592,
+      "sha256": "fde89cdb5c2d08ae65de7ef4abca1876c93ba3796002f5ac0bf7e4d4f5a94da0"
+    },
+    {
+      "path": "python314.zip",
+      "size": 4125572,
+      "sha256": "e13e610c2e56173cc933986f38c56c7439e4e1519ddf98829e92c5d348f1c376"
+    },
+    {
+      "path": "pythonw.exe",
+      "size": 104672,
+      "sha256": "e3889c5020644b9ecfd9e678f95372b1e127e29e6c02b1129ed88c38381d0972"
+    },
+    {
+      "path": "select.pyd",
+      "size": 33504,
+      "sha256": "fab1b4cee101359d82d72061b83cff1855337b3677b9fe01cd69f7548f4c496e"
+    },
+    {
+      "path": "sqlite3.dll",
+      "size": 1584864,
+      "sha256": "2940bee51c4a00c7e8f2a8a1be857d4c4ad23b2657fbf7fdf18e3a3fd20066c6"
+    },
+    {
+      "path": "unicodedata.pyd",
+      "size": 759008,
+      "sha256": "0d4f124b2d6622d276d777f7106972219f9b310edb5df8149c253da7c013d6d8"
+    },
+    {
+      "path": "vcruntime140.dll",
+      "size": 120400,
+      "sha256": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4"
+    },
+    {
+      "path": "vcruntime140_1.dll",
+      "size": 49776,
+      "sha256": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8"
+    },
+    {
+      "path": "winsound.pyd",
+      "size": 32992,
+      "sha256": "38eccf01b663abfad0bc40444043410fecc5af895be3a1efbc9bd1cfe787f5a6"
+    }
+  ]
+}

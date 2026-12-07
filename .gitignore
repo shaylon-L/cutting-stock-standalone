@@ -1,0 +1,44 @@
+# ===== 依赖 =====
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ===== 构建产物 =====
+dist/
+dist-electron/
+build/
+out/
+*.tsbuildinfo
+*.log
+.smoke-*/
+.smoke-profile*/
+
+# ===== 本地工程文件（用户数据，不入库）=====
+*.csp
+autosave/
+*.local
+
+# ===== 运行时内核产物（按版本锁解析，不批量入库）=====
+# 真相源在 sibling 仓 cutting_stock_dev；此处只跟踪版本锁与清单
+runtime/core/
+runtime/*.exe
+runtime/*.zip
+runtime/lm_result.json
+runtime/layout_compare/
+# 保留：runtime/CORE_VERSION.txt / runtime/kernel.lock.json / runtime/README.md
+
+# ===== IDE / 工具 =====
+.vscode/
+.idea/
+.trae/
+.workbuddy/
+*.swp
+
+# ===== OS =====
+Thumbs.db
+desktop.ini
+.DS_Store

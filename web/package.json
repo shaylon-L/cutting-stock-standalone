@@ -1,0 +1,66 @@
+{
+  "name": "cutting-stock-standalone",
+  "version": "0.1.0-m0",
+  "private": true,
+  "description": "切割优化独立版 - Electron + React + TS + Univer OSS（选型定案 2026-12-02 / 12-05 修订）",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@univerjs/core": "1.6.3",
+    "@univerjs/design": "1.6.3",
+    "@univerjs/engine-formula": "1.6.3",
+    "@univerjs/engine-render": "1.6.3",
+    "@univerjs/preset-sheets-conditional-formatting": "1.6.3",
+    "@univerjs/preset-sheets-core": "1.6.3",
+    "@univerjs/preset-sheets-data-validation": "1.6.3",
+    "@univerjs/preset-sheets-drawing": "1.6.3",
+    "@univerjs/preset-sheets-filter": "1.6.3",
+    "@univerjs/preset-sheets-find-replace": "1.6.3",
+    "@univerjs/preset-sheets-hyper-link": "1.6.3",
+    "@univerjs/preset-sheets-note": "1.6.3",
+    "@univerjs/preset-sheets-sort": "1.6.3",
+    "@univerjs/preset-sheets-table": "1.6.3",
+    "@univerjs/preset-sheets-thread-comment": "1.6.3",
+    "@univerjs/presets": "1.6.3",
+    "@univerjs/sheets": "1.6.3",
+    "@univerjs/sheets-formula": "1.6.3",
+    "@univerjs/sheets-ui": "1.6.3",
+    "@univerjs/ui": "1.6.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0",
+    "electron-vite": "6.0.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  },
+  "build": {
+    "appId": "com.cuttingstock.standalone",
+    "productName": "切割优化独立版",
+    "directories": {
+      "output": "../dist-electron"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "arch": [
+        "x64"
+      ]
+    }
+  }
+}
